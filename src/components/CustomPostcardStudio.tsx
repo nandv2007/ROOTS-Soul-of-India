@@ -72,13 +72,13 @@ const AESTHETIC_GALLERY = [
     id: "hampi-chariot",
     title: "Hampi Stone Chariot",
     region: "Karnataka",
-    url: "https://raw.githubusercontent.com/Dev-ctrl-7/ROOT/state-images/pinterest-cloudinary/public/images/states/karnataka/hampi-stone-chariot.jpg",
+    url: "/images/states/karnataka/hampi-stone-chariot.jpg",
   },
   {
     id: "golden-temple",
     title: "Harmandir Sahib",
     region: "Punjab",
-    url: "https://raw.githubusercontent.com/Dev-ctrl-7/ROOT/state-images/pinterest-cloudinary/public/images/states/punjab/harmandir-sahib.jpg",
+    url: "/images/states/punjab/harmandir-sahib.jpg",
   },
 ];
 

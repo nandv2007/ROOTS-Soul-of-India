@@ -20,6 +20,7 @@ const ALLOWED_HOSTS = new Set([
   "res.cloudinary.com",
   "i.pinimg.com",
   "raw.githubusercontent.com",
+  "roots-the-soul-of-india.vercel.app",
 ]);
 
 // Private/internal IP prefixes to block (SSRF protection)

@@ -143,11 +143,19 @@ export async function POST(req: Request) {
       });
     }
 
+    // Normalize source asset URL: if relative path, convert to absolute URL
+    let sourceAsset = imageUrl.trim();
+    if (sourceAsset.startsWith("/")) {
+      const siteOrigin =
+        process.env.NEXT_PUBLIC_SITE_URL ||
+        (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "https://roots-the-soul-of-india.vercel.app");
+      sourceAsset = `${siteOrigin}${sourceAsset}`;
+    }
+
     // Determine whether imageUrl is a public ID or remote URL
-    const isRemoteUrl = imageUrl.startsWith("http://") || imageUrl.startsWith("https://");
+    const isRemoteUrl = sourceAsset.startsWith("http://") || sourceAsset.startsWith("https://");
 
     // Clean source asset URL: strip query parameters for remote fetch to prevent signature distortion
-    let sourceAsset = imageUrl.trim();
     if (isRemoteUrl) {
       if (sourceAsset.includes("res.cloudinary.com/")) {
         const match = sourceAsset.match(/\/image\/fetch\/(?:s--[A-Za-z0-9_-]+--\/)?[^\/]+\/(https?:\/\/.+)$/);
