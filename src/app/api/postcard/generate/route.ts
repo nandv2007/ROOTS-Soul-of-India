@@ -143,12 +143,10 @@ export async function POST(req: Request) {
       });
     }
 
-    // Normalize source asset URL: if relative path, convert to absolute URL
+    // Normalize source asset URL: if relative path, convert to canonical production origin
     let sourceAsset = imageUrl.trim();
     if (sourceAsset.startsWith("/")) {
-      const siteOrigin =
-        process.env.NEXT_PUBLIC_SITE_URL ||
-        (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "https://roots-the-soul-of-india.vercel.app");
+      const siteOrigin = process.env.NEXT_PUBLIC_SITE_URL || "https://roots-the-soul-of-india.vercel.app";
       sourceAsset = `${siteOrigin}${sourceAsset}`;
     }
 
