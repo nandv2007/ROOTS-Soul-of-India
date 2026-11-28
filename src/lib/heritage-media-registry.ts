@@ -168,18 +168,18 @@ export const HERITAGE_MEDIA_REGISTRY: Record<string, HeritageMediaRecord> = {
     mediaType: "photograph",
     classification: "contemporary",
     captureDate: "Contemporary",
-    originalSourceUrl: "https://unsplash.com/photos/1ed5d0df56fe",
-    archiveInstitution: "Unsplash Verified Cultural Heritage Collection",
-    photographer: "Kalyan Varma (Open Cultural Documentation)",
-    license: "Unsplash Open Access License",
+    originalSourceUrl: "https://commons.wikimedia.org/wiki/File:Brihadeeswarar_Temple_Vimana.jpg",
+    archiveInstitution: "Wikimedia Commons Cultural Heritage Archive",
+    photographer: "Bhanu Deepthi",
+    license: "Creative Commons Attribution 2.0 Generic (CC BY 2.0)",
     localPath: "/archives/thanjavur_contemporary_verified.jpg",
     cloudinaryPublicId: "roots/archives/thanjavur_contemporary_verified",
     altText:
-      "Contemporary sunlight view of the 216-foot granite tower of Brihadisvara Temple crowned by its 80-tonne monolithic cupola under clear skies.",
+      "Contemporary sunlight view of the 216-foot granite Vimana of Brihadisvara Temple with Subramanya shrine and cloistered courtyard, Thanjavur.",
     verificationStatus: "verified_authentic",
     verificationNotes:
-      "Identical courtyard angle showing the soaring vertical scale of Raja Raja Chola I's architectural masterpiece, completed in 1010 CE.",
-    dimensions: { width: 1200, height: 900 }
+      "Matches the exact courtyard perspective and colossal granite pyramid documented in Linnaeus Tripe's 1860 albumen photograph.",
+    dimensions: { width: 2048, height: 1220 }
   },
 
   // 4. KONARK — SUN TEMPLE JAGAMOHAN (ASSEMBLY HALL)
@@ -212,18 +212,18 @@ export const HERITAGE_MEDIA_REGISTRY: Record<string, HeritageMediaRecord> = {
     mediaType: "photograph",
     classification: "contemporary",
     captureDate: "Contemporary",
-    originalSourceUrl: "https://commons.wikimedia.org/wiki/File:Exterior_of_The_Sun_temple,_Konark,_Odisha,_India.jpg",
-    archiveInstitution: "Wikimedia Commons Open Architectural Archive",
-    photographer: "Mohitfusion (Archaeological Documentation)",
-    license: "Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)",
+    originalSourceUrl: "https://commons.wikimedia.org/wiki/File:Konark_Sun_Temple_Puri_district,_Odisha,_India.jpg",
+    archiveInstitution: "Wikimedia Commons Cultural Heritage Archive",
+    photographer: "Subhransu S. Satpathy",
+    license: "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
     localPath: "/archives/konark_contemporary_jagamohan.jpg",
     cloudinaryPublicId: "roots/archives/konark_contemporary_jagamohan",
     altText:
-      "Contemporary high-resolution exterior view of the tiered chlorite and khondalite pyramidal Jagamohan roof at the Konark Sun Temple.",
+      "Contemporary high-resolution exterior view of the tiered chlorite and khondalite stepped pyramidal Jagamohan assembly hall at the Konark Sun Temple.",
     verificationStatus: "verified_authentic",
     verificationNotes:
-      "Direct structural match with the 1890 ASI photograph, focusing on the exterior pyramidal structure rather than a disconnected chariot wheel detail.",
-    dimensions: { width: 2736, height: 3648 }
+      "Direct architectural match with the 1890 ASI photograph, capturing the complete stepped pyramidal assembly hall and guardian Gajasimha lions.",
+    dimensions: { width: 2048, height: 1238 }
   },
 
   // 5. AGRA — TAJ MAHAL & YAMUNA RIVERFRONT
@@ -256,18 +256,18 @@ export const HERITAGE_MEDIA_REGISTRY: Record<string, HeritageMediaRecord> = {
     mediaType: "photograph",
     classification: "contemporary",
     captureDate: "Contemporary",
-    originalSourceUrl: "https://unsplash.com/photos/c60657eea523",
-    archiveInstitution: "Unsplash Verified Architectural Archive",
-    photographer: "Sylwia Bartyzel",
-    license: "Unsplash Open Access License",
+    originalSourceUrl: "https://commons.wikimedia.org/wiki/File:Taj_Mahal_from_Mehtab_Bagh.jpg",
+    archiveInstitution: "Wikimedia Commons Cultural Heritage Archive",
+    photographer: "Ganesh Mohan T",
+    license: "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
     localPath: "/archives/taj_contemporary_verified.jpg",
     cloudinaryPublicId: "roots/archives/taj_contemporary_verified",
     altText:
-      "Contemporary high-resolution view of the white marble dome and minarets of the Taj Mahal reflecting on water with clear symmetrical perspective.",
+      "Contemporary view of the Taj Mahal marble dome and minarets rising above the sandstone riverfront terrace wall, photographed across the Yamuna River from Mehtab Bagh.",
     verificationStatus: "verified_authentic",
     verificationNotes:
-      "Captures the timeless marble symmetry, riverside majesty, and 400-year enduring heritage of Shah Jahan's Mughal architectural masterpiece.",
-    dimensions: { width: 1200, height: 800 }
+      "Matching riverfront vantage point across the Yamuna River, aligning with Samuel Bourne's 1860 wet-collodion survey.",
+    dimensions: { width: 2048, height: 1353 }
   }
 };
 

@@ -10,15 +10,12 @@ import {
   ExternalLink,
   Code2,
   ShieldCheck,
-  Video,
   Info,
   CheckCircle2,
   AlertCircle,
   Loader2,
 } from "lucide-react";
 import Image from "next/image";
-import { CldVideoPlayer } from "next-cloudinary";
-import "next-cloudinary/dist/cld-video-player.css";
 import { getCloudName } from "@/lib/cloudinary";
 import { ImageWithFallback } from "./ImageWithFallback";
 
@@ -148,7 +145,7 @@ const CULTURAL_SUBJECTS: CulturalSubject[] = [
 export function CloudinaryAIHeritageLab() {
   const [selectedFeature, setSelectedFeature] = useState<AIFeature>(AI_FEATURES[0]);
   const [selectedSubject, setSelectedSubject] = useState<CulturalSubject>(CULTURAL_SUBJECTS[0]);
-  const [activeTab, setActiveTab] = useState<"preview" | "video" | "code">("preview");
+  const [activeTab, setActiveTab] = useState<"preview" | "code">("preview");
   const [copiedCode, setCopiedCode] = useState(false);
   const [sliderPosition, setSliderPosition] = useState<number>(50);
   const [signedAiUrl, setSignedAiUrl] = useState<string>("");
@@ -295,17 +292,6 @@ export function HeritageComponent() {
             }`}
           >
             Live Artifact
-          </button>
-          <button
-            onClick={() => setActiveTab("video")}
-            className={`px-3 py-1.5 rounded-lg text-xs font-serif transition-all flex items-center gap-1.5 ${
-              activeTab === "video"
-                ? "bg-[#5B0E1B] text-white shadow-xs font-medium"
-                : "text-[#6E6255] dark:text-[#A89886]"
-            }`}
-          >
-            <Video className="w-3.5 h-3.5" />
-            <span>Living Video Player</span>
           </button>
           <button
             onClick={() => setActiveTab("code")}
@@ -553,42 +539,6 @@ export function HeritageComponent() {
               {copiedCode ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
               <span>{copiedCode ? "Copied Signed URL!" : "Copy Signed Cloudinary URL"}</span>
             </button>
-          </div>
-        </div>
-      )}
-
-      {/* Video Player Tab */}
-      {activeTab === "video" && (
-        <div className="space-y-4 animate-fade-in">
-          <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border border-[#C59B27]/40 shadow-2xl bg-black">
-            <CldVideoPlayer
-              id="heritage-video-player"
-              width="1920"
-              height="1080"
-              src="samples/elephants"
-              colors={{
-                accent: "#D4AF37",
-                base: "#5B0E1B",
-                text: "#FAF8F5",
-              }}
-              transformation={{
-                crop: "fill",
-                quality: "auto",
-              }}
-            />
-          </div>
-          <div className="p-4 rounded-2xl bg-white dark:bg-[#1A1613] border border-[#C59B27]/25 flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
-            <div>
-              <span className="text-[#8C5320] dark:text-[#D4AF37] font-bold block text-sm font-serif">
-                Gajendra: The Sacred Indian Elephant in Temple Culture (CldVideoPlayer)
-              </span>
-              <p className="text-xs text-[#6E6255] dark:text-[#A89886] font-sans mt-0.5 max-w-2xl">
-                The Asian Elephant (<em>Elephas maximus</em>) is revered across Indian heritage as Airavata, the vahana of Indra, and the emblem of Chola stone architecture and temple processions. Streamed with adaptive bitrate streaming via <code className="font-mono text-[#5B0E1B] dark:text-[#E5C378]">next-cloudinary</code> with royal palette branding.
-              </p>
-            </div>
-            <code className="text-[11px] bg-[#FAF8F5] dark:bg-[#120F0D] px-3 py-1.5 rounded-lg border border-[#C59B27]/30 text-[#5B0E1B] dark:text-[#E5C378]">
-              &lt;CldVideoPlayer src=&quot;samples/elephants&quot; colors=&#123;...&#125; /&gt;
-            </code>
           </div>
         </div>
       )}

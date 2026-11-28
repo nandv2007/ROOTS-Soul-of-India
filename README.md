@@ -21,7 +21,7 @@ Deployment: **Next.js 16 App Router on Vercel Production**
 - **Cultural Atlas**: An interactive vector map and 36-territory curated exhibition dashboard.
 - **State Exhibitions**: Monochromatic visual identities for each state (e.g., Tamil Nadu Temple Bronze, Rajasthan Royal Burgundy, Kerala Backwater Emerald).
 - **Living Heritage Galleries**: Deep explorations of regional cuisine (Taste), handloom textiles (Textiles), indigenous childhood games (Play), and sacred calendar celebrations (Festivals).
-- **Archive Lens & AI Heritage Lab**: Stationary temporal comparison sliders contrasting 19th-century Archaeological Survey of India (ASI) photographic plates with contemporary living worship, alongside Cloudinary Generative AI restoration (`e_gen_restore`, `b_gen_fill`) and cultural video streaming via `CldVideoPlayer`.
+- **Archive Lens & AI Heritage Lab**: Stationary temporal comparison sliders contrasting 19th-century Archaeological Survey of India (ASI) photographic plates with contemporary living worship, alongside Cloudinary Generative AI restoration (`e_gen_restore`, `b_gen_fill`).
 - **Postal Bureau (Postcard Studio)**: Interactive edge-rendered postcard generation chaining multi-layer typographic overlays (`l_text`), postal cancellation marks, and heritage sepia toning.
 - **Epistle from Home**: An intimate letter sealed with an ancient Tamil wax seal (**வேர்** / *Roots*) with Web Audio acoustic tanpura harmonics and bronze temple bells.
 
@@ -40,17 +40,16 @@ Cloudinary acts as the computational visual engine of ROOTS, performing media op
 | **5** | **Archival Sepia & Halide** | `e_sepia:75`, `e_grayscale`, `e_vignette:30` | Recreates 1860s albumen silver survey plates in the Archive Lens and vintage postcard modes. |
 | **6** | **Edge Typographic Overlays** | `l_text:<font>_<size>_<weight>:<text>,co_rgb:<hex>,g_<pos>,x_<n>,y_<n>` | Synthesizes custom postcards with postal cancellation marks, recipient dedications, and handwritten letters without client canvas rendering. |
 | **7** | **AI Heritage Restoration** | `e_gen_restore`, `b_gen_fill,c_pad` | Generative restoration of scratches on ancient temple plates and 16:9 widescreen outpainting. |
-| **8** | **Cultural Video Player** | `CldVideoPlayer` (adaptive streaming) | Streams sacred elephant temple culture (`samples/elephants`) with customized burgundy/gold branding. |
 
 ---
 
 ## 🛠️ Official Cloudinary Hackathon Toolkits Implemented
 
-ROOTS incorporates all four official Cloudinary developer toolkits:
+ROOTS incorporates official Cloudinary developer toolkits:
 
 | Toolkit | Package / Source | Implementation in ROOTS |
 |---|---|---|
-| **1. Next.js Starter Kit** | `next-cloudinary` (v7.1.0) | Powers `CldImage` responsive delivery, image transformations, and `CldVideoPlayer` video streaming in Next.js 16 App Router. |
+| **1. Next.js Starter Kit** | `next-cloudinary` (v7.1.0) | Powers `CldImage` responsive delivery, image transformations, and signed fetch in Next.js 16 App Router. |
 | **2. React AI Starter Kit** | `@cloudinary/react` & `@cloudinary/url-gen` | Powers the **Cloudinary AI Heritage Lab** with Generative AI restoration (`e_gen_restore`), Generative fill (`b_gen_fill`), and transformation pipelines. |
 | **3. Skills Pack** | `cloudinary-devs/skills` | Full 6-skill package installed in `.agents/skills/` (`cloudinary-next`, `cloudinary-react`, `cloudinary-docs`, `cloudinary-transformations`, `cloudinary-upload`, `cloudinary-video`). |
 | **4. AI Power Start Prompt** | Automated Stack Orchestrator | Multi-stage AI setup pipeline executing framework detection, SDK configuration, SHA-1 signed fetch endpoint, and delivery validation. |
