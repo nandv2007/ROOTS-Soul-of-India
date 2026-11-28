@@ -1,9 +1,16 @@
 # ROOTS — The Soul of India
 > *"Every place has a story. Every story deserves to be felt."*
 
+[![Live Production Demo](https://img.shields.io/badge/Live%20Demo-roots--the--soul--of--india.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://roots-the-soul-of-india.vercel.app)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-ROOTS--Soul--of--India-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nandv2007/ROOTS-Soul-of-India)
+[![Next.js 16](https://img.shields.io/badge/Next.js-16.4.5-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![Cloudinary](https://img.shields.io/badge/Cloudinary-Powered-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)](https://cloudinary.com/)
+
+**Live Production URL**: [https://roots-the-soul-of-india.vercel.app](https://roots-the-soul-of-india.vercel.app)  
+**GitHub Repository**: [https://github.com/nandv2007/ROOTS-Soul-of-India](https://github.com/nandv2007/ROOTS-Soul-of-India)  
 Built for the **Cloudinary November 2026 Mini-Hackathon: "Celebrate Where You're From"**  
 Primary Scope: **Pan-Indian Cultural Heritage Across All 36 States & Union Territories**  
-Deployment: Next.js 16 App Router on Vercel  
+Deployment: **Next.js 16 App Router on Vercel Production**  
 
 ---
 
@@ -85,8 +92,8 @@ ROOTS incorporates all four official Cloudinary developer toolkits:
 
 ```bash
 # Clone the repository
-git clone https://github.com/Dev-ctrl-7/ROOT.git
-cd ROOT
+git clone https://github.com/nandv2007/ROOTS-Soul-of-India.git
+cd ROOTS-Soul-of-India
 
 # Install dependencies
 npm install
